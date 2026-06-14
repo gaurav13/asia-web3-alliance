@@ -2,7 +2,7 @@ import { SiteHeader } from "@/components/site-header"
 import { HeroSection } from "@/components/hero-section"
 import { RealityPurposeSection } from "@/components/reality-purpose-section"
 import { InstitutionsBar } from "@/components/institutions-bar"
-import { AboutSection } from "@/components/about-section"
+import { MissionSection } from "@/components/mission-section"
 import { EcosystemSection } from "@/components/ecosystem-section"
 import { LeadershipSection } from "@/components/leadership-section"
 import { ProgramsEventsSection } from "@/components/programs-events-section"
@@ -16,7 +16,7 @@ export default function Page() {
       <HeroSection />
       <RealityPurposeSection />
       <InstitutionsBar />
-      <AboutSection />
+      <MissionSection />
       <EcosystemSection />
       <PartnersSection />
       <LeadershipSection />

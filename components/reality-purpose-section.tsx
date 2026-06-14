@@ -29,12 +29,12 @@ const PURPOSE_ITEMS = [
 
 export function RealityPurposeSection() {
   return (
-    <section className="grid lg:grid-cols-2">
-      <div className="bg-secondary px-6 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20 xl:px-14">
+    <section className="grid lg:grid-cols-[1fr_auto_1fr] lg:items-stretch">
+      <div className="flex flex-col justify-center bg-secondary px-6 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-16 xl:px-14">
         <p className="text-xs font-semibold tracking-[0.2em] text-muted-foreground">
           THE REALITY FOR STARTUPS
         </p>
-        <h2 className="mt-5 font-heading text-3xl font-bold leading-tight text-foreground text-balance sm:text-4xl lg:text-[2.65rem] lg:leading-[1.15]">
+        <h2 className="mt-5 font-heading text-3xl font-bold leading-tight text-foreground text-balance sm:text-4xl lg:text-[2.35rem] lg:leading-[1.15]">
           Most Startups Fail Not Because of Ideas, But Because of{" "}
           <em className="italic text-[#C0483F]">Missing Relationships.</em>
         </h2>
@@ -58,42 +58,40 @@ export function RealityPurposeSection() {
         </div>
       </div>
 
-      <div className="relative flex min-h-[520px] flex-col bg-navy text-navy-foreground lg:min-h-0 lg:flex-row">
-        <div className="relative h-72 w-full shrink-0 lg:h-auto lg:w-[44%]">
-          <Image
-            src="/images/board-2.png"
-            alt="AWAJ leadership"
-            fill
-            className="object-cover object-top"
-            sizes="(max-width: 1024px) 100vw, 22vw"
-          />
-        </div>
+      <div className="relative h-72 w-full lg:h-auto lg:w-[220px] xl:w-[260px]">
+        <Image
+          src="/images/board-2.png"
+          alt="AWAJ leadership"
+          fill
+          className="object-cover object-top"
+          sizes="260px"
+        />
+      </div>
 
-        <div className="flex flex-1 flex-col justify-center px-6 py-10 sm:px-8 lg:py-14 lg:pl-8 lg:pr-10 xl:pr-14">
-          <p className="text-xs font-semibold tracking-[0.2em] text-gold">
-            OUR PURPOSE
-          </p>
-          <h2 className="mt-5 font-heading text-3xl font-bold leading-tight text-balance sm:text-4xl lg:text-[2.65rem] lg:leading-[1.15]">
-            We Close the Gap. You Achieve What&apos;s{" "}
-            <span className="text-[#C0483F]">Possible.</span>
-          </h2>
-          <p className="mt-5 max-w-md text-sm leading-relaxed text-navy-foreground/80 sm:text-[15px]">
-            AWAJ was created to bridge the gap between innovation and
-            opportunity. We help startups access the ecosystem, relationships,
-            and resources that typically take years to build.
-          </p>
+      <div className="flex flex-col justify-center bg-navy px-6 py-12 text-navy-foreground sm:px-8 lg:py-14 lg:pl-14 lg:pr-6 xl:pl-20 xl:pr-8">
+        <p className="text-[11px] font-semibold tracking-[0.2em] text-gold">
+          OUR PURPOSE
+        </p>
+        <h2 className="mt-4 max-w-md font-heading text-2xl font-bold leading-tight text-balance sm:text-3xl lg:max-w-lg lg:text-[1.85rem] lg:leading-[1.2]">
+          We Close the Gap. You Achieve What&apos;s{" "}
+          <span className="text-[#C0483F]">Possible.</span>
+        </h2>
+        <p className="mt-4 max-w-md text-xs leading-relaxed text-navy-foreground/80 sm:text-sm lg:max-w-lg">
+          AWAJ was created to bridge the gap between innovation and
+          opportunity. We help startups access the ecosystem, relationships, and
+          resources that typically take years to build.
+        </p>
 
-          <ul className="mt-8 space-y-3">
-            {PURPOSE_ITEMS.map((item) => (
-              <li key={item} className="flex items-center gap-3 text-sm text-navy-foreground/90">
-                <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E61F26]">
-                  <Check className="h-3 w-3 text-white" strokeWidth={3} />
-                </span>
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
+        <ul className="mt-6 max-w-md space-y-2.5 lg:max-w-lg">
+          {PURPOSE_ITEMS.map((item) => (
+            <li key={item} className="flex items-center gap-2.5 text-xs text-navy-foreground/90 sm:text-sm">
+              <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#E61F26]">
+                <Check className="h-2.5 w-2.5 text-white" strokeWidth={3} />
+              </span>
+              {item}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )
